@@ -18,8 +18,8 @@ METRLA:
 
   model_args:
     num_nodes: 207
-    top_p: 0.7
-    alpha: 0.5
+    top_p: 0.5
+    alpha: 0.1
     input_dim: 3
     output_dim: 1
     out_steps: 12
@@ -119,7 +119,7 @@ PEMS08:
   weight_decay: 0.00
   milestones: [40,60,80]
   clip_grad: 5
-  batch_size: 16
+  batch_size: 8
   max_epochs: 200
   early_stop: 20
 
